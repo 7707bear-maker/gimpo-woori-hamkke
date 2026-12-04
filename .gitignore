@@ -1,0 +1,26 @@
+# Sensitive documents
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.hwp
+*.docx
+
+# Secrets & env
+.env
+.env.*
+*.pem
+*.key
+serviceAccountKey.json
+
+# Firebase & Node
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

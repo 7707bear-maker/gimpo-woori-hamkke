@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="경기도 김포시 통진읍 율마로 333에 위치한 노인요양시설 김포우리함께요양원(우리함께요양원 김포점). 정원 94명 규모, 다학제 전문 인력 상주, 치매예방 인지 프로그램 및 입소 상담 031-985-8878.">
+  <title>김포우리함께요양원 | 자연 속에서 어르신과 함께하는 노인요양시설</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-meta">
+        <span>경기도 김포시 통진읍 율마로 333</span>
+        <span>·</span>
+        <span>노인장기요양보험 지정 노인요양시설 (정원 94명)</span>
+      </div>
+      <a href="tel:031-985-8878"><strong>입소·방문 상담 031-985-8878</strong></a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="김포우리함께요양원 홈으로 이동">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12c-2.5 4.5-9.5 9-9.5 9Z"></path>
+            <path d="M9 12.5l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">김포우리함께요양원</span>
+          <span class="brand-sub">우리함께요양원 김포점 · 노인요양시설</span>
+        </div>
+      </a>
+
+      <nav aria-label="주요 메뉴">
+        <ul class="nav-links">
+          <li><a href="#team">전문 인력</a></li>
+          <li><a href="#facility">시설 둘러보기</a></li>
+          <li><a href="#programs">일과·프로그램</a></li>
+          <li><a href="#calculator">예상 비용</a></li>
+          <li><a href="#admission">입소 안내</a></li>
+          <li><a href="#contact">오시는 길</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:031-985-8878" class="header-phone" aria-label="대표 전화 연결">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          031-985-8878
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">입소 상담 신청</a>
+      </div>
+
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav">
+      <ul>
+        <li><a href="#team">전문 인력</a></li>
+        <li><a href="#facility">시설 둘러보기</a></li>
+        <li><a href="#programs">일과·프로그램</a></li>
+        <li><a href="#calculator">월 예상 비용 계산기</a></li>
+        <li><a href="#admission">입소 안내</a></li>
+        <li><a href="#contact">상담·오시는 길</a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="tel:031-985-8878" class="btn btn-secondary">전화 상담 031-985-8878</a>
+        <a href="#contact" class="btn btn-primary">무료 입소·방문 상담</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="pill pill-pine">김포 통진읍 · 정원 94명 노인요양시설</span>
+            <span class="pill pill-gold">6개 직군 전문 인력 통합 케어</span>
+          </div>
+          <h1 class="hero-title">
+            김포의 맑은 자연 속에서<br>
+            어르신과 <span class="accent">우리 함께</span><br>
+            걸어가는 따뜻한 일상
+          </h1>
+          <p class="hero-desc">
+            김포우리함께요양원은 의사·간호사·작업치료사·사회복지사·요양보호사가
+            한마음으로 협력하여 어르신의 건강한 노후와 가족의 든든한 안심을 지켜드립니다.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary btn-lg">무료 입소·방문 상담</a>
+            <a href="tel:031-985-8878" class="btn btn-secondary btn-lg">전화 문의 031-985-8878</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>정원 94명</strong>
+              <span>체계적 대규모 노인요양시설</span>
+            </div>
+            <div class="stat-box">
+              <strong>다학제 팀</strong>
+              <span>의료·간호·재활·복지 상주</span>
+            </div>
+            <div class="stat-box">
+              <strong>지상 주차장</strong>
+              <span>구래역 연계 · 방문 편리</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img src="./images/garden.jpg" alt="김포의 푸른 자연과 따뜻한 햇살이 어우러진 김포우리함께요양원 전경과 산책 정원">
+          </div>
+          <div class="hero-floating-card">
+            <div class="floating-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <strong>경기도 김포시 통진읍 율마로 333</strong>
+              <span>김포골드라인 구래역 인근 · 지상 주차장 완비</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multidisciplinary Specialist Team -->
+    <section id="team" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Multidisciplinary Care Team</span>
+          <h2 class="section-title">각 분야 전문가가 함께 지키는 어르신의 건강</h2>
+          <p class="section-subtitle">
+            김포우리함께요양원은 단순 돌봄을 넘어 의료·간호·재활·정서·복지가 유기적으로 연결된 통합 케어를 제공합니다.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <span class="team-badge">의료 협진</span>
+            <h3>촉탁의(의사) 정기 진료</h3>
+            <p>정기적인 건강 검진과 만성질환 경과 관찰, 투약 처방 관리로 어르신의 건강 변화를 조기에 살핍니다.</p>
+          </article>
+
+          <article class="team-card">
+            <span class="team-badge">간호 케어</span>
+            <h3>간호사 · 간호조무사 상주</h3>
+            <p>매일 혈압·혈당·체온 등 활력징후를 측정하고 욕창 예방, 복약 지도, 응급 상황 대응을 전문적으로 수행합니다.</p>
+          </article>
+
+          <article class="team-card">
+            <span class="team-badge">생활 케어</span>
+            <h3>24시간 요양보호사 전담</h3>
+            <p>식사 보조, 체위 변경, 정기 목욕도움, 배설 및 이동 지원까지 어르신의 존엄을 지키는 세심한 밀착 돌봄을 실천합니다.</p>
+          </article>
+
+          <article class="team-card">
+            <span class="team-badge">기능 회복</span>
+            <h3>작업치료사 맞춤 재활</h3>
+            <p>어르신의 신체 기능 유지와 일상생활 동작(ADL) 향상을 위한 개인별 작업·인지 재활 훈련을 진행합니다.</p>
+          </article>
+
+          <article class="team-card">
+            <span class="team-badge">정서·가족 지원</span>
+            <h3>사회복지사 상담·소통</h3>
+            <p>입소 적응 상담, 장기요양등급 안내, 보호자님과의 정기 소통 및 가족 지원 프로그램을 세심하게 운영합니다.</p>
+          </article>
+
+          <article class="team-card">
+            <span class="team-badge">영양·위생</span>
+            <h3>맞춤 식단 &amp; 청결 관리</h3>
+            <p>질환과 저작 능력에 맞춘 균형 식단과 정기 침구 살균·목욕 관리로 쾌적하고 건강한 생활 환경을 유지합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facility Tour -->
+    <section id="facility" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Facility Gallery</span>
+          <h2 class="section-title">햇살과 자연이 어우러진 쾌적한 시설</h2>
+          <p class="section-subtitle">
+            어르신의 안전한 이동과 편안한 휴식을 최우선으로 설계한 김포우리함께요양원의 공간을 둘러보세요.
+          </p>
+        </div>
+
+        <div class="facility-tabs" role="tablist" aria-label="시설 공간 선택">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-garden">전경 · 산책정원</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-room">쾌적한 생활실</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-program">인지·재활 프로그램실</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-lounge">햇살 라운지</button>
+        </div>
+
+        <div id="tab-garden" class="facility-panel active" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/garden.jpg" alt="김포우리함께요양원 외부 전경과 산책 정원">
+          </div>
+          <div class="facility-info">
+            <h3>맑은 공기와 햇살이 가득한 김포 통진읍 전경</h3>
+            <p>
+              도심의 소음에서 벗어나 푸른 나무와 계절 꽃을 가까이에서 느낄 수 있는 환경으로,
+              어르신들이 안전하게 산책하고 보호자님과 여유롭게 시간을 보낼 수 있습니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>휠체어 이동이 편안한 완만한 무장애 산책 동선</li>
+              <li><span class="check-dot">✓</span>보호자 방문 시 편리하게 이용 가능한 넓은 지상 주차장</li>
+              <li><span class="check-dot">✓</span>사계절 자연 채광과 환기가 우수한 쾌적한 입지</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="tab-room" class="facility-panel" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/room.jpg" alt="채광이 좋은 김포우리함께요양원 생활실">
+          </div>
+          <div class="facility-info">
+            <h3>집처럼 포근하고 안전한 생활실</h3>
+            <p>
+              전동 의료용 침대, 미끄럼 방지 바닥, 벽면 안전 손잡이를 갖추어 낙상 위험을 줄이고
+              어르신 한 분 한 분이 편안히 숙면하실 수 있도록 세심하게 구성했습니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>어르신 상태와 성향에 맞춘 1인실·2인실·다인실 운영</li>
+              <li><span class="check-dot">✓</span>전 병상 긴급 호출벨 및 24시간 야간 순회 안전 확인</li>
+              <li><span class="check-dot">✓</span>주기적인 고온 살균 세탁 및 실내 공기질 관리</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="tab-program" class="facility-panel" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/program.jpg" alt="어르신들이 함께 참여하는 인지·여가 프로그램실">
+          </div>
+          <div class="facility-info">
+            <h3>활력과 웃음이 넘치는 인지·재활 프로그램실</h3>
+            <p>
+              일일 건강체조부터 치매예방 인지 활동, 원예·미술·음악 여가 프로그램까지
+              어르신의 신체 기능과 인지 활력을 높이는 다채로운 활동이 매일 이어집니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>작업치료사·사회복지사가 기획하는 단계별 치매예방 인지 프로그램</li>
+              <li><span class="check-dot">✓</span>관절 유연성과 근력 유지를 위한 매일 건강체조</li>
+              <li><span class="check-dot">✓</span>보호자와 함께하는 가족 지원 프로그램 및 생신 잔치</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="tab-lounge" class="facility-panel" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/lounge.jpg" alt="어르신과 요양보호사가 담소를 나누는 햇살 라운지">
+          </div>
+          <div class="facility-info">
+            <h3>가족과 따뜻한 정을 나누는 햇살 라운지</h3>
+            <p>
+              통창으로 햇살이 환하게 들어오는 라운지에서 이웃 어르신과 차를 마시며 담소를 나누고,
+              방문하신 가족들과 오붓하게 면회하실 수 있는 아늑한 공용 공간입니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>개방감 있는 채광 창과 따뜻한 원목 인테리어</li>
+              <li><span class="check-dot">✓</span>가족 면회객을 위한 편안한 좌석 및 휴게 공간</li>
+              <li><span class="check-dot">✓</span>어르신 간 자연스러운 소통과 정서 교류 지원</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Schedule & Programs -->
+    <section id="programs" class="section section-pine">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Daily Life &amp; Programs</span>
+          <h2 class="section-title">규칙적인 일과와 맞춤형 인지·재활 프로그램</h2>
+          <p class="section-subtitle">
+            신체 기능 유지, 치매 예방, 정서적 교류가 조화롭게 어우러진 김포우리함께요양원의 하루입니다.
+          </p>
+        </div>
+
+        <div class="schedule-grid">
+          <div class="schedule-card">
+            <h3>어르신 하루 일과</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline-time">07:30 ~ 09:00</span>
+                <div class="timeline-text">
+                  <strong>기상 · 위생 도움 및 아침 식사</strong>
+                  <span>세면·구강 케어, 따뜻한 맞춤 아침 식사 및 오전 투약</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">09:30 ~ 11:30</span>
+                <div class="timeline-text">
+                  <strong>활력징후 점검 &amp; 일일 건강체조</strong>
+                  <span>간호팀 건강 체크, 관절 스트레칭 체조, 정기 목욕도움</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">12:00 ~ 13:30</span>
+                <div class="timeline-text">
+                  <strong>점심 식사 및 편안한 휴식</strong>
+                  <span>영양 균형 제철 식단 제공 후 개별 휴식 및 낮잠 시간</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">14:00 ~ 16:30</span>
+                <div class="timeline-text">
+                  <strong>치매예방 인지·여가 프로그램 &amp; 간식</strong>
+                  <span>작업치료·미술·음악·원예 활동, 오후 영양 간식 및 산책</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">17:30 ~ 21:00</span>
+                <div class="timeline-text">
+                  <strong>저녁 식사 · 여가 및 야간 안심 케어</strong>
+                  <span>저녁 투약, 체위 변경 및 24시간 야간 순회 안전 점검</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="schedule-card">
+            <h3>주요 특화 프로그램</h3>
+            <div class="program-list">
+              <div class="program-item">
+                <span class="program-tag">매일 운영</span>
+                <h4>일일 건강체조</h4>
+                <p>전신 스트레칭과 소도구 운동으로 관절 가동성과 근력을 지킵니다.</p>
+              </div>
+              <div class="program-item">
+                <span class="program-tag">인지 강화</span>
+                <h4>치매예방 인지 프로그램</h4>
+                <p>기억 회상, 퍼즐, 인지 학습지 등으로 두뇌 활력과 집중력을 높입니다.</p>
+              </div>
+              <div class="program-item">
+                <span class="program-tag">작업 재활</span>
+                <h4>기능 회복 작업치료</h4>
+                <p>작업치료사와 함께 소근육 훈련 및 일상생활 자립 기능을 유지합니다.</p>
+              </div>
+              <div class="program-item">
+                <span class="program-tag">정서 치유</span>
+                <h4>미술 · 음악 · 원예 여가</h4>
+                <p>노래교실, 꽃꽂이, 만들기 활동으로 성취감과 심리적 안정을 돕습니다.</p>
+              </div>
+              <div class="program-item">
+                <span class="program-tag">가족 소통</span>
+                <h4>가족 지원 프로그램</h4>
+                <p>보호자 간담회, 활동 소식 공유, 명절·생신 행사로 가족과 함께합니다.</p>
+              </div>
+              <div class="program-item">
+                <span class="program-tag">위생 케어</span>
+                <h4>정기 목욕 · 이미용</h4>
+                <p>어르신 컨디션에 맞춘 체계적 주간 목욕도움과 단정한 이미용을 지원합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cost Calculator -->
+    <section id="calculator" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Estimated Monthly Cost</span>
+          <h2 class="section-title">장기요양 월 예상 입소 비용 계산기</h2>
+          <p class="section-subtitle">
+            어르신의 등급과 본인부담률, 희망 병실을 선택해 한 달 예상 비용을 미리 확인해 보세요.
+          </p>
+        </div>
+
+        <div class="calc-wrapper">
+          <div class="calc-card">
+            <div class="calc-group">
+              <span class="calc-label">1. 장기요양등급 선택</span>
+              <div class="option-grid" data-calc-group="grade">
+                <button type="button" class="choice-btn" data-value="grade1">
+                  <strong>1등급</strong>
+                  <span>최중증 케어</span>
+                </button>
+                <button type="button" class="choice-btn active" data-value="grade2">
+                  <strong>2등급</strong>
+                  <span>중증 케어</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="grade3">
+                  <strong>3~5등급</strong>
+                  <span>시설급여 인정</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">2. 본인부담률 구분</span>
+              <div class="option-grid cols-2" data-calc-group="copayRate">
+                <button type="button" class="choice-btn active" data-value="0.2">
+                  <strong>일반 대상자 (20%)</strong>
+                  <span>공단 80% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0.12">
+                  <strong>감경 대상자 (12%)</strong>
+                  <span>40% 감경 · 공단 88% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0.08">
+                  <strong>감경 대상자 (8%)</strong>
+                  <span>60% 감경 · 공단 92% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0">
+                  <strong>기초생활수급자 (0%)</strong>
+                  <span>급여 전액 지원</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">3. 희망 병실 유형</span>
+              <div class="option-grid" data-calc-group="room">
+                <button type="button" class="choice-btn active" data-value="multi">
+                  <strong>다인실</strong>
+                  <span>상급침실료 없음</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="double">
+                  <strong>2인실</strong>
+                  <span>월 30만원 참고</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="single">
+                  <strong>1인실</strong>
+                  <span>월 60만원 참고</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result" aria-live="polite">
+            <div>
+              <span class="calc-result-tag">30일 기준 참고 모의계산</span>
+              <div class="calc-total-label">보호자 월 예상 납부액</div>
+              <div id="calcTotal" class="calc-total-amount">899,400원</div>
+
+              <div class="calc-breakdown">
+                <div class="breakdown-row">
+                  <span>월 장기요양 급여 총액</span>
+                  <strong id="calcBenefitTotal">2,547,000원</strong>
+                </div>
+                <div class="breakdown-row highlight">
+                  <span>국민건강보험공단 지원금</span>
+                  <strong id="calcNhisSupport">-2,037,600원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>급여 본인부담금</span>
+                  <strong id="calcCopay">509,400원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>비급여 식대·간식비 (참고치)</span>
+                  <strong id="calcMeal">390,000원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>상급침실료</span>
+                  <strong id="calcRoom">0원 (추가비용 없음)</strong>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p class="calc-note">
+                ※ 위 금액은 30일 기준 참고용 모의 계산이며, 실제 비급여 항목(식대·간식비·상급침실료) 및 공실 현황은 시설 대표번호(031-985-8878)로 문의하시면 가장 정확하게 안내해 드립니다.
+              </p>
+              <a href="tel:031-985-8878" class="btn btn-gold" style="width: 100%;">정확한 비용·공실 전화 문의</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission & FAQ -->
+    <section id="admission" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Admission &amp; FAQ</span>
+          <h2 class="section-title">입소 절차 및 자주 묻는 질문</h2>
+          <p class="section-subtitle">
+            장기요양등급 1~2등급 및 시설급여 인정 3~5등급 어르신이 입소하실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>전화 · 방문 상담</h3>
+            <p>031-985-8878로 문의하시거나 직접 방문해 시설 환경과 공실 현황을 확인합니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>장기요양등급 확인</h3>
+            <p>장기요양인정서(시설급여)를 확인하며, 등급이 없으신 경우 신청 절차를 친절히 도와드립니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>건강진단 및 서류 준비</h3>
+            <p>입소용 건강진단서(전염성 질환 확인), 복용 약 처방전, 신분증 등 서류를 준비합니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>입소 계약 및 맞춤 케어</h3>
+            <p>계약 완료 후 간호·재활·복지팀이 어르신의 초기 적응과 개인별 케어 플랜을 시작합니다.</p>
+          </article>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>아직 장기요양등급이 없는데 상담을 받을 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              네, 가능합니다. 국민건강보험공단 장기요양인정 신청부터 의사소견서 발급, 방문조사 준비까지
+              김포우리함께요양원 사회복지사가 무료로 상세히 안내해 드립니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>김포골드라인 대중교통이나 자가용으로 방문하기 편한가요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              경기도 김포시 통진읍 율마로 333에 위치해 있으며, 김포골드라인 구래역에서 버스로 연계 이동이 가능합니다.
+              차량으로 방문하시는 보호자님을 위한 지상 주차장도 마련되어 있습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>현재 공실 현황과 정확한 비급여 비용은 어떻게 확인하나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              정원 94명 규모로 병실 유형별 공실 상황이 수시로 변동되므로,
+              대표전화 031-985-8878 또는 아래 무료 상담 신청을 남겨주시면 최신 공실과 정확한 비용을 안내해 드립니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation & Location -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Contact &amp; Location</span>
+          <h2 class="section-title">김포우리함께요양원 상담 및 오시는 길</h2>
+          <p class="section-subtitle">
+            어르신의 편안한 내일을 위해 언제든 부담 없이 문의하고 방문해 보세요.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card">
+            <h3>무료 입소·방문 상담 신청</h3>
+            <p class="sub">연락처를 남겨주시면 담당 사회복지사가 신속하고 친절하게 안내해 드립니다.</p>
+
+            <form id="consultForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="guardianName">보호자 성함 *</label>
+                  <input type="text" id="guardianName" name="guardianName" placeholder="홍길동" required>
+                </div>
+                <div class="field">
+                  <label for="guardianPhone">연락처 *</label>
+                  <input type="tel" id="guardianPhone" name="guardianPhone" placeholder="010-0000-0000" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="careGrade">어르신 장기요양등급</label>
+                  <select id="careGrade" name="careGrade">
+                    <option value="등급 확인 중 / 미신청">등급 확인 중 / 아직 없음</option>
+                    <option value="1등급">1등급</option>
+                    <option value="2등급">2등급</option>
+                    <option value="3~5등급 (시설급여)">3~5등급 (시설급여)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="visitType">희망 상담 유형</label>
+                  <select id="visitType" name="visitType">
+                    <option value="전화 상담">전화 상담</option>
+                    <option value="직접 방문 투어">직접 방문 투어</option>
+                    <option value="공실·비용 및 등급 문의">공실·비용 및 등급 문의</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="consultMessage">문의 내용 (선택)</label>
+                <textarea id="consultMessage" name="consultMessage" placeholder="어르신의 연세, 건강 상태, 희망 입소 시기 등을 편하게 남겨주세요."></textarea>
+              </div>
+
+              <label class="consent-row">
+                <input type="checkbox" id="privacyConsent" required>
+                <span>입소·방문 상담 안내를 위한 개인정보(성함, 연락처) 수집 및 이용에 동의합니다.</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">무료 상담 신청하기</button>
+              <div id="formFeedback" class="form-feedback" role="status"></div>
+            </form>
+          </div>
+
+          <div class="info-card">
+            <h3>오시는 길 및 시설 정보</h3>
+            <p class="sub">방문 전 전화 주시면 더욱 편안하게 시설 투어를 도와드립니다.</p>
+
+            <ul class="info-list">
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>대표 상담 전화</strong>
+                  <span><a href="tel:031-985-8878">031-985-8878</a> (입소·공실·방문 상담)</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>시설 주소</strong>
+                  <span>경기도 김포시 통진읍 율마로 333 (우리함께요양원 김포점)</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="1" y="3" width="15" height="13"></rect>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>대중교통 및 주차</strong>
+                  <span>김포골드라인 구래역 하차 후 버스 연계 · 시설 지상 주차장 완비</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="map-card">
+              <strong>김포우리함께요양원 지도 바로가기</strong>
+              <p>경기도 김포시 통진읍 율마로 333</p>
+              <div class="map-links">
+                <a class="btn btn-primary btn-sm" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%ED%86%B5%EC%A7%84%EC%9D%8D%20%EC%9C%A8%EB%A7%88%EB%A1%9C%20333" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a>
+                <a class="btn btn-secondary btn-sm" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%ED%86%B5%EC%A7%84%EC%9D%8D%20%EC%9C%A8%EB%A7%88%EB%A1%9C%20333" target="_blank" rel="noopener noreferrer">카카오맵 보기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>김포우리함께요양원 (우리함께요양원 김포점)</strong>
+          <p>
+            경기도 김포시 통진읍에 위치한 노인요양시설(정원 94명)로,
+            전문 인력과 따뜻한 마음으로 어르신의 건강하고 행복한 노후를 함께합니다.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <div>기관명: 김포우리함께요양원 (우리함께요양원 김포점)</div>
+          <div>주소: 경기도 김포시 통진읍 율마로 333</div>
+          <div>대표전화: 031-985-8878 | 시설 유형: 노인요양시설 (정원 94명)</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 김포우리함께요양원. All rights reserved.</span>
+        <span>Hosted on Firebase Hosting (gimpo-woori-hamkke)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions" aria-label="빠른 실행 버튼">
+    <a href="tel:031-985-8878" class="fab fab-call" aria-label="전화 상담 031-985-8878" title="전화 상담">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </a>
+    <button type="button" id="backToTop" class="fab fab-top" aria-label="맨 위로 이동" title="맨 위로">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
